@@ -1,7 +1,13 @@
 {
+<<<<<<< HEAD
     "C_Cpp.errorSquiggles": "disabled",
     "files.associations": {
         "*.embeddedhtml": "html",
         "stdio.h": "c"
+=======
+    "files.associations": {
+        "*.embeddedhtml": "html",
+        "stdlib.h": "c"
+>>>>>>> e672da07a61f03d73132187e91adbb9afb6e5093
     }
 }
